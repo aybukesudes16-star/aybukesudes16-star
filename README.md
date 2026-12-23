@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 **Education:** B.Sc. in Electrical & Electronics Engineering (`GPA: 3.15`) & Computer Engineering Double Major (`GPA: 3.52`) @ **Marmara University** | Erasmus Exchange @ **TU Ilmenau**
+- 🎓 **Education:** B.Sc. in Electrical & Electronics Engineering & Computer Engineering Double Major (`GPA: 3.52`) @ **Marmara University** | Erasmus Exchange @ **TU Ilmenau**
 - 🔬 **Engineering Experience:**
   - **Electronic Design Intern** @ *Turkish National Observatories (TUG)* — Antalya (2026)
   - **Hardware Design Intern** @ *Andasis Elektronik* — İstanbul (2026)
