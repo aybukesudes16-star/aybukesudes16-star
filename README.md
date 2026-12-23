@@ -1,6 +1,6 @@
 ### Hi there, I'm Aybüke Sude Atay! 👋
 
-I am a dedicated **Electrical and Electronics Engineering** student at **Marmara University**, concurrently pursuing a **Double Major in Computer Engineering** [0.1.2]. My technical focus lies at the intersection of **microelectronics, chip design, embedded systems, and PCB design** [0.1.2].
+I am a dedicated **Electrical and Electronics Engineering** student at **Marmara University**, concurrently pursuing a **Double Major in Computer Engineering** . My technical focus lies at the intersection of **microelectronics, chip design, embedded systems, and PCB design** .
 
 - 🎓 **Education:** B.Sc. in EEE & Computer Engineering (Double Major) @ Marmara University | Erasmus @ TU Ilmenau [0.1.2]
 - 🔬 **Experience & Programs:** 
