@@ -66,11 +66,4 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=aybukesudes16-star&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aybukesudes16-star&layout=compact&theme=tokyonight&hide_border=true" />
-
 </div>
